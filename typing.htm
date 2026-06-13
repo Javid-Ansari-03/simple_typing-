@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            text-align: center;
+        }
+        .active{
+            background-color: green;
+            color: white;
+        }
+        p{
+           padding:10px;
+            display: inline-block;
+            width:50px;
+            height: 30px;
+            background-color: rgb(214, 201, 201);
+            color:black;
+
+        }
+        .red{
+            background-color: rgb(228, 75, 75);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    
+<div class="genrale">
+    <div>
+    <p class="key" data-key="q">Q</p>
+    <p class="key" data-key="w">W</p>
+    <p class="key" data-key="e">E</p>
+    <p class="key" data-key="r">R</p>
+    <p class="key" data-key="t">T</p>
+    <p class="key" data-key="y">Y</p>
+    <p class="key" data-key="u">U</p>
+    <p class="key" data-key="i">I</p>
+    <p class="key" data-key="o">O</p>
+    <p class="key" data-key="p">P</p>
+</div>
+    <div>
+        <p class="key" data-key="a">A</p>
+        <p class="key" data-key="s">S</p>
+        <p class="key" data-key="d">D</p>
+        <p class="key" data-key="f">F</p>
+        <p class="key" data-key="g">G</p>
+        <p class="key" data-key="h">H</p>
+        <p class="key" data-key="j">J</p>
+        <p class="key" data-key="k">K</p>
+        <p class="key" data-key="l">L</p>
+    </div>
+    <DIV>
+        <P class="key" data-key="z">Z</P>
+        <P class="key" data-key="x">X</P>
+        <P class="key" data-key="c">C</P>
+        <P class="key" data-key="v">V</P>
+        <P class="key" data-key="b">B</P>
+        <P class="key" data-key="n">N</P>
+        <P class="key" data-key="m">M</P>
+    </DIV>
+<textarea name="" id=""></textarea>
+</div>
+<script>
+    document.addEventListener("keydown",function(e){
+        const key=document.querySelector(`.key[data-key="${e.key}"]`);
+        if(key){
+            key.classList.add("active");}}
+    );
+    document.addEventListener("keyup",function(e){
+        const key=document.querySelector(`.key[data-key="${e.key}"]`);
+        if(key){
+            key.classList.remove("active");} 
+    }   
+    );
+   
+ 
+</script>
+</body>
+</html>
